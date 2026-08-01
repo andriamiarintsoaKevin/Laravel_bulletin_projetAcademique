@@ -10,5 +10,21 @@
 CHANGELOG.md export-ignore
 .styleci.yml export-ignore
 
-# Ignorer tout le dossier des traductions
+# --- RÈGLES DE DÉTECTION DU LANGAGE (LINGUIST) ---
+
+# Ignorer le SCSS, CSS et JS du calcul du langage
+*.scss linguist-vendored
+*.sass linguist-vendored
+*.css linguist-vendored
+*.js linguist-vendored
+
+# Ignorer les dossiers d'assets et de traduction
 lang/** linguist-vendored
+resources/sass/** linguist-vendored
+resources/scss/** linguist-vendored
+resources/css/** linguist-vendored
+public/** linguist-vendored
+
+# Forcer la détection de PHP et des vues Blade en PHP
+*.blade.php linguist-language=PHP
+*.php linguist-language=PHP
